@@ -4,7 +4,7 @@ Bachelor of Computer Systems who is passionate about Web Development, Networking
 
 ## 🌐 Portfolio
 
-🌍 https://portfolio.faishalkc.eu.org/
+[![Visit](https://img.shields.io/badge/Visit-portfolio.faishalkc.eu.org-7C3AED?style=for-the-badge\&logo=googlechrome\&logoColor=white)](https://portfolio.faishalkc.eu.org/)
 
 ## 🌐 Socials
 
