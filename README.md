@@ -8,11 +8,11 @@ Bachelor of Computer Systems who is passionate about Web Development, Network Co
 
 ## 🌐 Socials
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white)](https://github.com/faishalkc)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=wheniwork&logoColor=white)](https://linkedin.com/in/faishal-hady)
-[![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?logo=bombardier&logoColor=white)](https://x.com/faishalkc)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?logo=instagram&logoColor=white)](https://instagram.com/faishalkc)
-[![Facebook](https://img.shields.io/badge/Facebook-1877F2?logo=facebook&logoColor=white)](https://facebook.com/faishalhady56)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)
+![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=x&logoColor=white)
+![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)
+![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)
 
 # 💻 Tech Stack
 
