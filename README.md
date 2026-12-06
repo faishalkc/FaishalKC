@@ -37,10 +37,10 @@ Bachelor of Computer Systems who is passionate about Web Development, Network Co
 
 # 📊 GitHub Stats
 
-[![GitHub Stats](https://gitshine.com/card/faishalkc)](https://gitshine.com/stats/faishalkc)
+[![GitHub Stats](https://gitshine.com/card/faishalkc)]
 
-[![GitHub Stats](https://gitshine.com/card/faishalkc?layout=languages)](https://gitshine.com/stats/faishalkc)
+[![GitHub Stats](https://gitshine.com/card/faishalkc?layout=languages)]
 
 ### 🔝 Top Contributed Repo
 
-[![GitHub Stats](https://gitshine.com/card/faishalkc?layout=repos)](https://gitshine.com/stats/faishalkc)
+[![GitHub Stats](https://gitshine.com/card/faishalkc?layout=repos)]
