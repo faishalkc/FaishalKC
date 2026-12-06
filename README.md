@@ -9,7 +9,6 @@ Bachelor of Computer Systems who is passionate about Web Development, Network Co
 ## 🌐 Socials
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white)](https://github.com/faishalkc)
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?logo=polymerproject&logoColor=white)](https://portfolio.faishalkc.eu.org/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=wheniwork&logoColor=white)](https://linkedin.com/in/faishal-hady)
 [![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?logo=bombardier&logoColor=white)](https://x.com/faishalkc)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?logo=instagram&logoColor=white)](https://instagram.com/faishalkc)
