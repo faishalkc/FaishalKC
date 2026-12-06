@@ -1,6 +1,6 @@
 # Hi there, I'm Muhammad Faishal Hady 👋
 
-Bachelor of Computer Systems who is passionate about Web Development, Networking, and Information Technology. I enjoy building web applications, exploring network technologies, and continuously learning new things in the IT field.
+Bachelor of Computer Systems who is passionate about Web Development, Network Computer, and Information Technology. I enjoy building web applications, exploring network technologies, and continuously learning new things in the IT field.
 
 ## 🌐 Portfolio
 
